@@ -12,4 +12,7 @@ Dans cette page vous trouverez les différents élément de notre documentation.
 [Cahier de recette V2.pdf](https://github.com/user-attachments/files/18402424/Cahier.de.recette.V2.pdf) 
 
 
+Le cahier de conception sera remplie lors des premiers ateliers avec les utlisateurs finaux. Les besoins précise étant pas possible à déterminer avant ces derniers.
+
+
 [Cahier de conception.pdf](https://github.com/user-attachments/files/18402423/Cahier.de.conception.pdf) 
